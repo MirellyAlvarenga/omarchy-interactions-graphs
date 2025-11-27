@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-11-27">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <nodes>
+      <node id="Acharab" label="Acharab" />
+      <node id="Because789" label="Because789" />
+      <node id="CWood-sdf" label="CWood-sdf" />
+      <node id="CaffeinatedTech" label="CaffeinatedTech" />
+      <node id="Cammisuli" label="Cammisuli" />
+      <node id="DankyoDev" label="DankyoDev" />
+      <node id="ElBrodino" label="ElBrodino" />
+      <node id="Furyfree" label="Furyfree" />
+      <node id="JJDizz1L" label="JJDizz1L" />
+      <node id="JamesShelley" label="JamesShelley" />
+      <node id="JaxonWright" label="JaxonWright" />
+      <node id="JoostdeK" label="JoostdeK" />
+      <node id="Kn0ax" label="Kn0ax" />
+      <node id="LeonardoTrapani" label="LeonardoTrapani" />
+      <node id="Luquatic" label="Luquatic" />
+      <node id="Mayank-8127" label="Mayank-8127" />
+      <node id="Michallote" label="Michallote" />
+      <node id="MulSori" label="MulSori" />
+      <node id="NicolasDorier" label="NicolasDorier" />
+      <node id="PDXPuma" label="PDXPuma" />
+      <node id="Rnedlose" label="Rnedlose" />
+      <node id="RushiChaganti" label="RushiChaganti" />
+      <node id="SYKwong" label="SYKwong" />
+      <node id="SamrudhNelli" label="SamrudhNelli" />
+      <node id="Serendeep" label="Serendeep" />
+      <node id="Zeus-Deus" label="Zeus-Deus" />
+      <node id="ZorudaRinku" label="ZorudaRinku" />
+      <node id="abenz1267" label="abenz1267" />
+      <node id="acrogenesis" label="acrogenesis" />
+      <node id="aericson" label="aericson" />
+      <node id="aifrim" label="aifrim" />
+      <node id="aki1ro" label="aki1ro" />
+      <node id="alansikora" label="alansikora" />
+      <node id="alexperreault" label="alexperreault" />
+      <node id="andnig" label="andnig" />
+      <node id="andresatierf" label="andresatierf" />
+      <node id="andrewjanssen" label="andrewjanssen" />
+      <node id="anoldguy" label="anoldguy" />
+      <node id="antoniodavid" label="antoniodavid" />
+      <node id="arcbjorn" label="arcbjorn" />
+      <node id="astralaster" label="astralaster" />
+      <node id="bastnic" label="bastnic" />
+      <node id="bjarneo" label="bjarneo" />
+      <node id="c4software" label="c4software" />
+      <node id="cannikin" label="cannikin" />
+      <node id="celsobenedetti" label="celsobenedetti" />
+      <node id="chriopter" label="chriopter" />
+      <node id="chrismazanec" label="chrismazanec" />
+      <node id="cluah" label="cluah" />
+      <node id="copilot-pull-request-reviewer[bot]" label="copilot-pull-request-reviewer[bot]" />
+      <node id="crestanigui" label="crestanigui" />
+      <node id="ctarx" label="ctarx" />
+      <node id="cyppe" label="cyppe" />
+      <node id="d-cas" label="d-cas" />
+      <node id="d0ctr" label="d0ctr" />
+      <node id="d3vw" label="d3vw" />
+      <node id="da-maltsev" label="da-maltsev" />
+      <node id="dariogriffo" label="dariogriffo" />
+      <node id="davidcbacker" label="davidcbacker" />
+      <node id="daviewales" label="daviewales" />
+      <node id="devzeth" label="devzeth" />
+      <node id="dharmavagabond" label="dharmavagabond" />
+      <node id="dhh" label="dhh" />
+      <node id="diogonapoles" label="diogonapoles" />
+      <node id="douglascamata" label="douglascamata" />
+      <node id="dreyacosta" label="dreyacosta" />
+      <node id="eifr" label="eifr" />
+      <node id="ericjim" label="ericjim" />
+      <node id="fazzledev" label="fazzledev" />
+      <node id="fcmiranda" label="fcmiranda" />
+      <node id="fhammerschmidt" label="fhammerschmidt" />
+      <node id="flaviolivolsi" label="flaviolivolsi" />
+      <node id="flozano" label="flozano" />
+      <node id="gjoedvad" label="gjoedvad" />
+      <node id="golgor" label="golgor" />
+      <node id="gthelding" label="gthelding" />
+      <node id="guilhermetk" label="guilhermetk" />
+      <node id="h4636oh" label="h4636oh" />
+      <node id="halilozercan" label="halilozercan" />
+      <node id="hegjon" label="hegjon" />
+      <node id="henrysipp" label="henrysipp" />
+      <node id="hjanuschka" label="hjanuschka" />
+      <node id="iamobservable" label="iamobservable" />
+      <node id="iccodes" label="iccodes" />
+      <node id="itsscb" label="itsscb" />
+      <node id="jamesmcm" label="jamesmcm" />
+      <node id="jammie-jelly" label="jammie-jelly" />
+      <node id="jankeesvw" label="jankeesvw" />
+      <node id="jardahrazdera" label="jardahrazdera" />
+      <node id="jeremy" label="jeremy" />
+      <node id="jheuing" label="jheuing" />
+      <node id="jmargeta" label="jmargeta" />
+      <node id="joelgaff" label="joelgaff" />
+      <node id="johntheyoung" label="johntheyoung" />
+      <node id="jonashan" label="jonashan" />
+      <node id="joonjeong" label="joonjeong" />
+      <node id="jorgemanrubia" label="jorgemanrubia" />
+      <node id="jroes" label="jroes" />
+      <node id="jzetterman" label="jzetterman" />
+      <node id="keyfer" label="keyfer" />
+      <node id="killeik" label="killeik" />
+      <node id="kodnin" label="kodnin" />
+      <node id="kromsam" label="kromsam" />
+      <node id="landsman" label="landsman" />
+      <node id="lestex" label="lestex" />
+      <node id="lewispb" label="lewispb" />
+      <node id="limxuan" label="limxuan" />
+      <node id="lucasrcezimbra" label="lucasrcezimbra" />
+      <node id="ludagoo" label="ludagoo" />
+      <node id="ludo237" label="ludo237" />
+      <node id="lukehsiao" label="lukehsiao" />
+      <node id="mah3uz" label="mah3uz" />
+      <node id="malparty" label="malparty" />
+      <node id="manofcolombia" label="manofcolombia" />
+      <node id="manuel1618" label="manuel1618" />
+      <node id="marcinczenko" label="marcinczenko" />
+      <node id="martinmose" label="martinmose" />
+      <node id="mattlanham" label="mattlanham" />
+      <node id="melonamin" label="melonamin" />
+      <node id="melpomene" label="melpomene" />
+      <node id="mghextreme" label="mghextreme" />
+      <node id="mlombardi96" label="mlombardi96" />
+      <node id="mrlarsendk" label="mrlarsendk" />
+      <node id="mroboff" label="mroboff" />
+      <node id="nicoestrada" label="nicoestrada" />
+      <node id="nilszeilon" label="nilszeilon" />
+      <node id="nixsh5" label="nixsh5" />
+      <node id="nkasco" label="nkasco" />
+      <node id="npenza" label="npenza" />
+      <node id="nytr0gen" label="nytr0gen" />
+      <node id="odd-git" label="odd-git" />
+      <node id="osmansemir" label="osmansemir" />
+      <node id="parnoldx" label="parnoldx" />
+      <node id="patroza" label="patroza" />
+      <node id="pawlobanano" label="pawlobanano" />
+      <node id="pilgren" label="pilgren" />
+      <node id="pipetogrep" label="pipetogrep" />
+      <node id="pkordel" label="pkordel" />
+      <node id="precision" label="precision" />
+      <node id="purrsec" label="purrsec" />
+      <node id="r3ap3r2004" label="r3ap3r2004" />
+      <node id="rafaelbernard" label="rafaelbernard" />
+      <node id="rajofearth" label="rajofearth" />
+      <node id="reshadman" label="reshadman" />
+      <node id="rez1coder" label="rez1coder" />
+      <node id="rhodes-b" label="rhodes-b" />
+      <node id="rmacklin" label="rmacklin" />
+      <node id="roberto-aguilar" label="roberto-aguilar" />
+      <node id="robertobarreda" label="robertobarreda" />
+      <node id="ryanrhughes" label="ryanrhughes" />
+      <node id="ryanyogan" label="ryanyogan" />
+      <node id="sailoz" label="sailoz" />
+      <node id="samanshirdel" label="samanshirdel" />
+      <node id="sepulworld" label="sepulworld" />
+      <node id="sgruendel" label="sgruendel" />
+      <node id="shawnanuptra" label="shawnanuptra" />
+      <node id="shawnyeager" label="shawnyeager" />
+      <node id="sixfourtwelve" label="sixfourtwelve" />
+      <node id="snek" label="snek" />
+      <node id="soubky0" label="soubky0" />
+      <node id="spdawson" label="spdawson" />
+      <node id="sspaeti" label="sspaeti" />
+      <node id="sudomateo" label="sudomateo" />
+      <node id="tahayvr" label="tahayvr" />
+      <node id="tamayotchi" label="tamayotchi" />
+      <node id="tibbe" label="tibbe" />
+      <node id="timmo001" label="timmo001" />
+      <node id="tjdevries" label="tjdevries" />
+      <node id="tom-jagus" label="tom-jagus" />
+      <node id="v-oleg" label="v-oleg" />
+      <node id="v3rtx" label="v3rtx" />
+      <node id="vlofgren" label="vlofgren" />
+      <node id="vyrx-dev" label="vyrx-dev" />
+      <node id="wltechblog" label="wltechblog" />
+      <node id="woopstar" label="woopstar" />
+      <node id="y0no" label="y0no" />
+      <node id="yawaramin" label="yawaramin" />
+      <node id="zachasme" label="zachasme" />
+    </nodes>
+    <edges>
+      <edge source="Because789" target="dhh" id="0" weight="16.0" />
+      <edge source="JJDizz1L" target="ryanrhughes" id="1" weight="4.0" />
+      <edge source="JoostdeK" target="dhh" id="2" weight="4.0" />
+      <edge source="Kn0ax" target="killeik" id="3" weight="12.0" />
+      <edge source="Michallote" target="robertobarreda" id="4" weight="8.0" />
+      <edge source="NicolasDorier" target="landsman" id="5" weight="8.0" />
+      <edge source="PDXPuma" target="dhh" id="6" weight="4.0" />
+      <edge source="Rnedlose" target="jheuing" id="7" weight="4.0" />
+      <edge source="abenz1267" target="fcmiranda" id="8" weight="4.0" />
+      <edge source="abenz1267" target="RushiChaganti" id="9" weight="44.0" />
+      <edge source="abenz1267" target="vyrx-dev" id="10" weight="8.0" />
+      <edge source="abenz1267" target="eifr" id="11" weight="4.0" />
+      <edge source="abenz1267" target="andnig" id="12" weight="8.0" />
+      <edge source="abenz1267" target="ryanrhughes" id="13" weight="4.0" />
+      <edge source="aericson" target="dhh" id="14" weight="4.0" />
+      <edge source="aifrim" target="ryanrhughes" id="15" weight="4.0" />
+      <edge source="aki1ro" target="crestanigui" id="16" weight="4.0" />
+      <edge source="alexperreault" target="bjarneo" id="17" weight="4.0" />
+      <edge source="andresatierf" target="robertobarreda" id="18" weight="24.0" />
+      <edge source="andresatierf" target="mroboff" id="19" weight="4.0" />
+      <edge source="antoniodavid" target="eifr" id="20" weight="4.0" />
+      <edge source="arcbjorn" target="itsscb" id="21" weight="8.0" />
+      <edge source="arcbjorn" target="jzetterman" id="22" weight="4.0" />
+      <edge source="astralaster" target="Cammisuli" id="23" weight="8.0" />
+      <edge source="bastnic" target="pilgren" id="24" weight="4.0" />
+      <edge source="c4software" target="dhh" id="25" weight="8.0" />
+      <edge source="celsobenedetti" target="RushiChaganti" id="26" weight="16.0" />
+      <edge source="chrismazanec" target="killeik" id="27" weight="4.0" />
+      <edge source="copilot-pull-request-reviewer[bot]" target="ZorudaRinku" id="28" weight="4.0" />
+      <edge source="copilot-pull-request-reviewer[bot]" target="acrogenesis" id="29" weight="8.0" />
+      <edge source="copilot-pull-request-reviewer[bot]" target="joonjeong" id="30" weight="4.0" />
+      <edge source="d0ctr" target="Furyfree" id="31" weight="4.0" />
+      <edge source="d3vw" target="shawnyeager" id="32" weight="4.0" />
+      <edge source="da-maltsev" target="jonashan" id="33" weight="4.0" />
+      <edge source="davidcbacker" target="jamesmcm" id="34" weight="8.0" />
+      <edge source="daviewales" target="dhh" id="35" weight="8.0" />
+      <edge source="devzeth" target="ElBrodino" id="36" weight="4.0" />
+      <edge source="dharmavagabond" target="d-cas" id="37" weight="4.0" />
+      <edge source="dharmavagabond" target="dhh" id="38" weight="4.0" />
+      <edge source="dhh" target="DankyoDev" id="39" weight="4.0" />
+      <edge source="dhh" target="h4636oh" id="40" weight="8.0" />
+      <edge source="dhh" target="johntheyoung" id="41" weight="4.0" />
+      <edge source="dhh" target="ctarx" id="42" weight="4.0" />
+      <edge source="dhh" target="sepulworld" id="43" weight="4.0" />
+      <edge source="dhh" target="ryanrhughes" id="44" weight="116.0" />
+      <edge source="dhh" target="parnoldx" id="45" weight="4.0" />
+      <edge source="dhh" target="nicoestrada" id="46" weight="4.0" />
+      <edge source="dhh" target="flaviolivolsi" id="47" weight="4.0" />
+      <edge source="dhh" target="ericjim" id="48" weight="16.0" />
+      <edge source="dhh" target="eifr" id="49" weight="8.0" />
+      <edge source="dhh" target="zachasme" id="50" weight="8.0" />
+      <edge source="dhh" target="pipetogrep" id="51" weight="12.0" />
+      <edge source="dhh" target="cluah" id="52" weight="4.0" />
+      <edge source="dhh" target="mroboff" id="53" weight="4.0" />
+      <edge source="dhh" target="sspaeti" id="54" weight="8.0" />
+      <edge source="dhh" target="kodnin" id="55" weight="4.0" />
+      <edge source="dhh" target="jardahrazdera" id="56" weight="28.0" />
+      <edge source="dhh" target="sgruendel" id="57" weight="8.0" />
+      <edge source="dhh" target="iccodes" id="58" weight="20.0" />
+      <edge source="dhh" target="abenz1267" id="59" weight="4.0" />
+      <edge source="dhh" target="chriopter" id="60" weight="12.0" />
+      <edge source="dhh" target="nilszeilon" id="61" weight="36.0" />
+      <edge source="dhh" target="melonamin" id="62" weight="4.0" />
+      <edge source="dhh" target="alansikora" id="63" weight="12.0" />
+      <edge source="dhh" target="JaxonWright" id="64" weight="16.0" />
+      <edge source="dhh" target="tahayvr" id="65" weight="8.0" />
+      <edge source="dhh" target="ryanyogan" id="66" weight="8.0" />
+      <edge source="dhh" target="cannikin" id="67" weight="4.0" />
+      <edge source="dhh" target="guilhermetk" id="68" weight="4.0" />
+      <edge source="dhh" target="npenza" id="69" weight="24.0" />
+      <edge source="dhh" target="anoldguy" id="70" weight="4.0" />
+      <edge source="dhh" target="henrysipp" id="71" weight="4.0" />
+      <edge source="dhh" target="Kn0ax" id="72" weight="24.0" />
+      <edge source="diogonapoles" target="guilhermetk" id="73" weight="4.0" />
+      <edge source="douglascamata" target="tahayvr" id="74" weight="4.0" />
+      <edge source="douglascamata" target="ryanyogan" id="75" weight="24.0" />
+      <edge source="dreyacosta" target="halilozercan" id="76" weight="4.0" />
+      <edge source="fazzledev" target="jheuing" id="77" weight="4.0" />
+      <edge source="flozano" target="joelgaff" id="78" weight="8.0" />
+      <edge source="gjoedvad" target="v3rtx" id="79" weight="4.0" />
+      <edge source="gthelding" target="precision" id="80" weight="4.0" />
+      <edge source="hegjon" target="eifr" id="81" weight="8.0" />
+      <edge source="hjanuschka" target="jankeesvw" id="82" weight="8.0" />
+      <edge source="jamesmcm" target="jroes" id="83" weight="4.0" />
+      <edge source="jammie-jelly" target="c4software" id="84" weight="4.0" />
+      <edge source="jardahrazdera" target="nkasco" id="85" weight="8.0" />
+      <edge source="jeremy" target="cyppe" id="86" weight="4.0" />
+      <edge source="jmargeta" target="Zeus-Deus" id="87" weight="4.0" />
+      <edge source="jorgemanrubia" target="landsman" id="88" weight="4.0" />
+      <edge source="jorgemanrubia" target="NicolasDorier" id="89" weight="4.0" />
+      <edge source="killeik" target="martinmose" id="90" weight="4.0" />
+      <edge source="kromsam" target="SamrudhNelli" id="91" weight="8.0" />
+      <edge source="landsman" target="CaffeinatedTech" id="92" weight="4.0" />
+      <edge source="lewispb" target="jardahrazdera" id="93" weight="4.0" />
+      <edge source="limxuan" target="abenz1267" id="94" weight="4.0" />
+      <edge source="lucasrcezimbra" target="golgor" id="95" weight="4.0" />
+      <edge source="ludo237" target="chriopter" id="96" weight="4.0" />
+      <edge source="ludo237" target="CWood-sdf" id="97" weight="4.0" />
+      <edge source="ludo237" target="ryanrhughes" id="98" weight="8.0" />
+      <edge source="ludo237" target="tahayvr" id="99" weight="8.0" />
+      <edge source="ludo237" target="Serendeep" id="100" weight="8.0" />
+      <edge source="ludo237" target="SYKwong" id="101" weight="4.0" />
+      <edge source="lukehsiao" target="Cammisuli" id="102" weight="12.0" />
+      <edge source="mah3uz" target="dhh" id="103" weight="4.0" />
+      <edge source="malparty" target="v-oleg" id="104" weight="4.0" />
+      <edge source="malparty" target="ryanyogan" id="105" weight="4.0" />
+      <edge source="manuel1618" target="ryanrhughes" id="106" weight="4.0" />
+      <edge source="melpomene" target="abenz1267" id="107" weight="4.0" />
+      <edge source="mghextreme" target="robertobarreda" id="108" weight="4.0" />
+      <edge source="mghextreme" target="purrsec" id="109" weight="4.0" />
+      <edge source="mghextreme" target="dhh" id="110" weight="4.0" />
+      <edge source="mghextreme" target="Luquatic" id="111" weight="4.0" />
+      <edge source="mghextreme" target="MulSori" id="112" weight="8.0" />
+      <edge source="mlombardi96" target="dhh" id="113" weight="4.0" />
+      <edge source="nytr0gen" target="dhh" id="114" weight="4.0" />
+      <edge source="odd-git" target="MulSori" id="115" weight="4.0" />
+      <edge source="patroza" target="nixsh5" id="116" weight="4.0" />
+      <edge source="pawlobanano" target="Mayank-8127" id="117" weight="8.0" />
+      <edge source="pkordel" target="ryanrhughes" id="118" weight="4.0" />
+      <edge source="rafaelbernard" target="arcbjorn" id="119" weight="8.0" />
+      <edge source="rafaelbernard" target="reshadman" id="120" weight="4.0" />
+      <edge source="rafaelbernard" target="jzetterman" id="121" weight="4.0" />
+      <edge source="rafaelbernard" target="dhh" id="122" weight="4.0" />
+      <edge source="rez1coder" target="andrewjanssen" id="123" weight="4.0" />
+      <edge source="rez1coder" target="MulSori" id="124" weight="4.0" />
+      <edge source="rhodes-b" target="dhh" id="125" weight="8.0" />
+      <edge source="rmacklin" target="jardahrazdera" id="126" weight="4.0" />
+      <edge source="rmacklin" target="soubky0" id="127" weight="8.0" />
+      <edge source="rmacklin" target="dhh" id="128" weight="12.0" />
+      <edge source="rmacklin" target="ryanrhughes" id="129" weight="4.0" />
+      <edge source="roberto-aguilar" target="keyfer" id="130" weight="4.0" />
+      <edge source="roberto-aguilar" target="martinmose" id="131" weight="8.0" />
+      <edge source="ryanrhughes" target="killeik" id="132" weight="4.0" />
+      <edge source="ryanrhughes" target="dhh" id="133" weight="12.0" />
+      <edge source="ryanrhughes" target="iamobservable" id="134" weight="8.0" />
+      <edge source="ryanrhughes" target="shawnyeager" id="135" weight="4.0" />
+      <edge source="ryanrhughes" target="ludagoo" id="136" weight="4.0" />
+      <edge source="ryanrhughes" target="mrlarsendk" id="137" weight="4.0" />
+      <edge source="ryanrhughes" target="joelgaff" id="138" weight="4.0" />
+      <edge source="ryanrhughes" target="manofcolombia" id="139" weight="4.0" />
+      <edge source="ryanrhughes" target="manuel1618" id="140" weight="4.0" />
+      <edge source="ryanrhughes" target="jzetterman" id="141" weight="8.0" />
+      <edge source="ryanrhughes" target="dariogriffo" id="142" weight="4.0" />
+      <edge source="ryanrhughes" target="sailoz" id="143" weight="4.0" />
+      <edge source="ryanrhughes" target="LeonardoTrapani" id="144" weight="8.0" />
+      <edge source="ryanrhughes" target="precision" id="145" weight="4.0" />
+      <edge source="ryanrhughes" target="tahayvr" id="146" weight="4.0" />
+      <edge source="ryanrhughes" target="anoldguy" id="147" weight="4.0" />
+      <edge source="ryanyogan" target="dhh" id="148" weight="8.0" />
+      <edge source="sailoz" target="dhh" id="149" weight="4.0" />
+      <edge source="samanshirdel" target="dhh" id="150" weight="8.0" />
+      <edge source="sgruendel" target="osmansemir" id="151" weight="4.0" />
+      <edge source="sgruendel" target="vyrx-dev" id="152" weight="4.0" />
+      <edge source="sgruendel" target="r3ap3r2004" id="153" weight="4.0" />
+      <edge source="shawnanuptra" target="ryanrhughes" id="154" weight="4.0" />
+      <edge source="sixfourtwelve" target="fhammerschmidt" id="155" weight="4.0" />
+      <edge source="snek" target="lestex" id="156" weight="4.0" />
+      <edge source="spdawson" target="dhh" id="157" weight="12.0" />
+      <edge source="spdawson" target="sgruendel" id="158" weight="4.0" />
+      <edge source="sspaeti" target="ryanrhughes" id="159" weight="4.0" />
+      <edge source="sudomateo" target="sgruendel" id="160" weight="4.0" />
+      <edge source="tibbe" target="dhh" id="161" weight="8.0" />
+      <edge source="timmo001" target="rajofearth" id="162" weight="4.0" />
+      <edge source="tjdevries" target="tahayvr" id="163" weight="8.0" />
+      <edge source="tom-jagus" target="mattlanham" id="164" weight="8.0" />
+      <edge source="vlofgren" target="JamesShelley" id="165" weight="8.0" />
+      <edge source="wltechblog" target="precision" id="166" weight="4.0" />
+      <edge source="woopstar" target="landsman" id="167" weight="8.0" />
+      <edge source="woopstar" target="tamayotchi" id="168" weight="16.0" />
+      <edge source="woopstar" target="Acharab" id="169" weight="12.0" />
+      <edge source="woopstar" target="vyrx-dev" id="170" weight="4.0" />
+      <edge source="woopstar" target="sgruendel" id="171" weight="8.0" />
+      <edge source="woopstar" target="dhh" id="172" weight="8.0" />
+      <edge source="woopstar" target="abenz1267" id="173" weight="8.0" />
+      <edge source="woopstar" target="marcinczenko" id="174" weight="4.0" />
+      <edge source="y0no" target="ryanrhughes" id="175" weight="8.0" />
+      <edge source="yawaramin" target="fhammerschmidt" id="176" weight="4.0" />
+    </edges>
+  </graph>
+</gexf>
